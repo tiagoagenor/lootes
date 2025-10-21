@@ -1,0 +1,2529 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Mapa sem título</name>
+	<gx:CascadingStyle kml:id="__managed_style_2FDB6B48BC3B33A4B399">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>1.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>7f000000</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1A7C3880CC3B33A4B399">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff0000ff</color>
+				<width>0.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>7f000000</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_2C2C7482353B33A4B398">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4.8</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0969641E063B33A4B399">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1A7C3880CC3B33A4B399</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2FDB6B48BC3B33A4B399</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_1A2790C21F3B33A4B398">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>3.2</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0506CCF14B3B33A4B398">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1A2790C21F3B33A4B398</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2C2C7482353B33A4B398</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="5811540D16000001">
+		<name>kml lotes</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_0506CCF14B3B33A4B398</styleUrl>
+		<Placemark id="5811540D16000002">
+			<name>Poligono 0</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<coordinates>
+					-44.83834087,-20.7068218141667,0 -44.8385153525,-20.7068973536111,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="5811540D16000003">
+			<name>Poligono 1</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<coordinates>
+					-44.8380058808333,-20.7072692430555,0 -44.8380929461111,-20.7071083180556,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="5811540D16000005">
+			<name>Poligono 3</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<coordinates>
+					-44.8388174697222,-20.7070404702778,0 -44.8388261938889,-20.7070442472222,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="5811540D16000006">
+			<name>Poligono 4</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8373488363889,-20.7071408522222,0 -44.8373664197223,-20.7070612413889,0 -44.8373746361111,-20.7070567263889,0 -44.8374329738889,-20.7071502758333,0 -44.8373795583334,-20.7071793919445,0 -44.8373638255556,-20.7072506238889,0 -44.8373846022222,-20.7073019547222,0 -44.8374064272222,-20.7073558761111,0 -44.8374663497222,-20.7073827075,0 -44.8374361127778,-20.7073991891666,0 -44.837331545,-20.7073523672222,0 -44.8373114322222,-20.7074434305555,0 -44.8372913191667,-20.7075344938889,0 -44.8372712061111,-20.7076255569444,0 -44.8372510930556,-20.7077166202777,0 -44.83723098,-20.7078076836111,0 -44.8372108669445,-20.7078987469445,0 -44.8371907538889,-20.7079898102778,0 -44.8371701380556,-20.70808315,0 -44.837146505,-20.7081901494444,0 -44.8371173408333,-20.7083221911111,0 -44.8372310786111,-20.7083731188889,0 -44.8372186986111,-20.7083975963889,0 -44.8370839280556,-20.7083372508333,0 -44.8373488363889,-20.7071408522222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000007">
+			<name>Poligono 5</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8388679988889,-20.7069587577778,0 -44.8388746886111,-20.7069627455555,0 -44.8388856016667,-20.7069684577778,0 -44.8388969113889,-20.7069734397222,0 -44.8389085630556,-20.7069776672222,0 -44.8389205,-20.7069811197222,0 -44.8389326633334,-20.7069837802778,0 -44.8389449947223,-20.7069856361111,0 -44.8389574333333,-20.7069866780555,0 -44.8389699191667,-20.7069869008333,0 -44.8388013438889,-20.7071644258333,0 -44.8387624791667,-20.7072155936111,0 -44.8387371875,-20.7072046441667,0 -44.8387773286111,-20.7071225572222,0 -44.8388174697222,-20.7070404702778,0 -44.8388261938889,-20.7070442472222,0 -44.8388679988889,-20.7069587577778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000008">
+			<name>Poligono 6</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Point>
+				<coordinates>0,0,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="5811540D16000009">
+			<name>Poligono 7</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8395053602778,-20.7057906430555,0 -44.8396012158333,-20.7057974505555,0 -44.8397462991667,-20.7057950816666,0 -44.8397768266667,-20.7057899088889,0 -44.8398067027778,-20.7058106072222,0 -44.8398354116666,-20.7058244408333,0 -44.8398116372222,-20.7058578880556,0 -44.8397514061111,-20.7058217605555,0 -44.8395990477778,-20.7058244811111,0 -44.8394938413889,-20.70581701,0 -44.8395053602778,-20.7057906430555,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600000A">
+			<name>Poligono 8</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<coordinates>
+					-44.8368836716666,-20.7106423177778,0 -44.8368660794444,-20.7106423011111,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="5811540D1600000B">
+			<name>Poligono 9</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8371204044444,-20.7090256888889,0 -44.837171925,-20.7089720647222,0 -44.8372947227778,-20.7090270491667,0 -44.8372967169445,-20.7090279961111,0 -44.8372996161111,-20.7090295783333,0 -44.8373023908333,-20.7090313469445,0 -44.8373050277778,-20.7090332933333,0 -44.8373075138889,-20.7090354080556,0 -44.8373098375,-20.7090376808333,0 -44.8373119866667,-20.7090401008333,0 -44.8373139511111,-20.7090426555555,0 -44.8373157213889,-20.7090453333333,0 -44.8373172891667,-20.7090481205556,0 -44.8373186461111,-20.7090510041667,0 -44.8373197861111,-20.7090539694445,0 -44.8373207036111,-20.7090570025,0 -44.8373213938889,-20.7090600883333,0 -44.8373218536111,-20.7090632122222,0 -44.8373220805556,-20.7090663583333,0 -44.8373220738889,-20.7090695119445,0 -44.8373218336111,-20.7090726572222,0 -44.8373213605556,-20.7090757791666,0 -44.8373206569444,-20.7090788625,0 -44.8373197266667,-20.7090818919444,0 -44.8373185741667,-20.7090848530555,0 -44.837317205,-20.7090877313889,0 -44.8373156255556,-20.7090905127778,0 -44.8373138438889,-20.7090931838889,0 -44.8373118683333,-20.7090957313889,0 -44.8373097088889,-20.7090981430555,0 -44.837262885,-20.7091468788889,0 -44.8371204044444,-20.7090256888889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600000C">
+			<name>Poligono 10</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8364868011111,-20.7101048019445,0 -44.8366739455555,-20.7101454672222,0 -44.8366523355556,-20.7102335091667,0 -44.8364651911111,-20.7101928436111,0 -44.8364868011111,-20.7101048019445,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600000D">
+			<name>Poligono 11</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8371968938889,-20.7086930441667,0 -44.8373096244445,-20.7087435208334,0 -44.8372394708334,-20.7088822261111,0 -44.8371700977778,-20.7088511636111,0 -44.8371685975,-20.7088504613889,0 -44.8371656788889,-20.7088489108333,0 -44.8371628825,-20.7088471727778,0 -44.8371602216667,-20.7088452552778,0 -44.8371577097222,-20.7088431677778,0 -44.8371553583333,-20.7088409202778,0 -44.8371531794445,-20.7088385241667,0 -44.8371511833333,-20.7088359911111,0 -44.8371493802778,-20.7088333327778,0 -44.8371477783333,-20.7088305627777,0 -44.8371463858334,-20.7088276944445,0 -44.8371452091667,-20.7088247416666,0 -44.8371442544445,-20.7088217188889,0 -44.8371435261111,-20.7088186408334,0 -44.8371430277778,-20.7088155222222,0 -44.8371427619445,-20.7088123786111,0 -44.8371427297222,-20.7088092252778,0 -44.8371429313889,-20.7088060775,0 -44.8371433658333,-20.7088029508333,0 -44.8371440311111,-20.70879986,0 -44.8371449238889,-20.7087968205556,0 -44.83714604,-20.7087938469444,0 -44.8371473736111,-20.7087909538889,0 -44.8371968938889,-20.7086930441667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600000E">
+			<name>Poligono 12</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8373096244445,-20.7087435208334,0 -44.8373703255555,-20.7087707005555,0 -44.8374136833333,-20.7087901144444,0 -44.83734353,-20.70892882,0 -44.8372394708334,-20.7088822261111,0 -44.8373096244445,-20.7087435208334,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600000F">
+			<name>Poligono 13</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8374136833333,-20.7087901144444,0 -44.8375437572222,-20.7088483566666,0 -44.8375302633333,-20.7088750369444,0 -44.8374619380555,-20.7089461522222,0 -44.8374611777778,-20.7089469252778,0 -44.8374587894445,-20.7089491375,0 -44.8374562427778,-20.7089511877778,0 -44.8374535502778,-20.7089530658334,0 -44.8374507252778,-20.7089547625,0 -44.8374477813889,-20.7089562697222,0 -44.8374447327778,-20.70895758,0 -44.8374415944445,-20.7089586869444,0 -44.8374383816667,-20.7089595852778,0 -44.8374351102778,-20.7089602705555,0 -44.8374317961111,-20.7089607394444,0 -44.837428455,-20.7089609897222,0 -44.8374251036111,-20.70896102,0 -44.8374217580556,-20.7089608302778,0 -44.837418435,-20.7089604213889,0 -44.83741515,-20.7089597955555,0 -44.8374119194444,-20.7089589552778,0 -44.8374087591666,-20.7089579052778,0 -44.8374056844444,-20.7089566505555,0 -44.83734353,-20.70892882,0 -44.8374136833333,-20.7087901144444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000010">
+			<name>Poligono 14</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8371968938889,-20.7086930441667,0 -44.8372381605555,-20.7086114527778,0 -44.8374115922222,-20.7086891088889,0 -44.8373703255555,-20.7087707005555,0 -44.8373096244445,-20.7087435208334,0 -44.8371968938889,-20.7086930441667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000011">
+			<name>Poligono 15</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8374115922222,-20.7086891088889,0 -44.8375850241667,-20.7087667652778,0 -44.8375437572222,-20.7088483566666,0 -44.8374136833333,-20.7087901144444,0 -44.8373703255555,-20.7087707005555,0 -44.8374115922222,-20.7086891088889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000012">
+			<name>Poligono 16</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8372381605555,-20.7086114527778,0 -44.8372794275,-20.7085298611111,0 -44.8374528588889,-20.7086075175,0 -44.8374115922222,-20.7086891088889,0 -44.8372381605555,-20.7086114527778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000013">
+			<name>Poligono 17</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8374528588889,-20.7086075175,0 -44.8376262905556,-20.7086851736111,0 -44.8375850241667,-20.7087667652778,0 -44.8374115922222,-20.7086891088889,0 -44.8374528588889,-20.7086075175,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000014">
+			<name>Poligono 18</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8372794275,-20.7085298611111,0 -44.8373206941667,-20.7084482697222,0 -44.8374941255555,-20.7085259261111,0 -44.8374528588889,-20.7086075175,0 -44.8372794275,-20.7085298611111,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000015">
+			<name>Poligono 19</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8374941255555,-20.7085259261111,0 -44.8376675572222,-20.7086035822222,0 -44.8376262905556,-20.7086851736111,0 -44.8374528588889,-20.7086075175,0 -44.8374941255555,-20.7085259261111,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000016">
+			<name>Poligono 20</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8373206941667,-20.7084482697222,0 -44.8373619608333,-20.7083666783333,0 -44.8375353922222,-20.7084443344444,0 -44.8374941255555,-20.7085259261111,0 -44.8373206941667,-20.7084482697222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000017">
+			<name>Poligono 21</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8375353922222,-20.7084443344444,0 -44.8377088238889,-20.7085219905555,0 -44.8376675572222,-20.7086035822222,0 -44.8374941255555,-20.7085259261111,0 -44.8375353922222,-20.7084443344444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000018">
+			<name>Poligono 22</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8373619608333,-20.7083666783333,0 -44.8374032275,-20.7082850869445,0 -44.8375766588889,-20.7083627430556,0 -44.8375353922222,-20.7084443344444,0 -44.8373619608333,-20.7083666783333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000019">
+			<name>Poligono 23</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8375766588889,-20.7083627430556,0 -44.8377500902778,-20.7084403988889,0 -44.8377088238889,-20.7085219905555,0 -44.8375353922222,-20.7084443344444,0 -44.8375766588889,-20.7083627430556,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600001A">
+			<name>Poligono 24</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8374032275,-20.7082850869445,0 -44.8374444941667,-20.7082034952778,0 -44.8376179252778,-20.7082811513889,0 -44.8375766588889,-20.7083627430556,0 -44.8374032275,-20.7082850869445,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600001B">
+			<name>Poligono 25</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8376179252778,-20.7082811513889,0 -44.8377913566666,-20.7083588075,0 -44.8377500902778,-20.7084403988889,0 -44.8375766588889,-20.7083627430556,0 -44.8376179252778,-20.7082811513889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600001C">
+			<name>Poligono 26</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8374444941667,-20.7082034952778,0 -44.8374857605555,-20.7081219038889,0 -44.8376591916666,-20.70819956,0 -44.8376179252778,-20.7082811513889,0 -44.8374444941667,-20.7082034952778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600001D">
+			<name>Poligono 27</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8376591916666,-20.70819956,0 -44.8378326230556,-20.7082772158333,0 -44.8377913566666,-20.7083588075,0 -44.8376179252778,-20.7082811513889,0 -44.8376591916666,-20.70819956,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600001E">
+			<name>Poligono 28</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8374857605555,-20.7081219038889,0 -44.8375270272222,-20.7080403122222,0 -44.8377004583333,-20.7081179683333,0 -44.8376591916666,-20.70819956,0 -44.8374857605555,-20.7081219038889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600001F">
+			<name>Poligono 29</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377004583333,-20.7081179683333,0 -44.8378738894445,-20.7081956241666,0 -44.8378326230556,-20.7082772158333,0 -44.8376591916666,-20.70819956,0 -44.8377004583333,-20.7081179683333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000020">
+			<name>Poligono 30</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8375270272222,-20.7080403122222,0 -44.8375682936111,-20.7079587208333,0 -44.8377417247222,-20.7080363769444,0 -44.8377004583333,-20.7081179683333,0 -44.8375270272222,-20.7080403122222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000021">
+			<name>Poligono 31</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377417247222,-20.7080363769444,0 -44.8379151558333,-20.7081140327778,0 -44.8378738894445,-20.7081956241666,0 -44.8377004583333,-20.7081179683333,0 -44.8377417247222,-20.7080363769444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000022">
+			<name>Poligono 32</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8375682936111,-20.7079587208333,0 -44.83760956,-20.7078771294445,0 -44.8377829908333,-20.7079547852778,0 -44.8377417247222,-20.7080363769444,0 -44.8375682936111,-20.7079587208333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000023">
+			<name>Poligono 33</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377417247222,-20.7080363769444,0 -44.8377829908333,-20.7079547852778,0 -44.8379564222222,-20.7080324411111,0 -44.8379151558333,-20.7081140327778,0 -44.8377417247222,-20.7080363769444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000024">
+			<name>Poligono 34</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.83760956,-20.7078771294445,0 -44.8376508263889,-20.7077955377778,0 -44.8378242572222,-20.7078731936111,0 -44.8377829908333,-20.7079547852778,0 -44.83760956,-20.7078771294445,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000025">
+			<name>Poligono 35</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377829908333,-20.7079547852778,0 -44.8378242572222,-20.7078731936111,0 -44.8379976883333,-20.7079508494444,0 -44.8379564222222,-20.7080324411111,0 -44.8377829908333,-20.7079547852778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000026">
+			<name>Poligono 36</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8376508263889,-20.7077955377778,0 -44.8376920927778,-20.7077139461111,0 -44.8378655236111,-20.7077916019445,0 -44.8378242572222,-20.7078731936111,0 -44.8376508263889,-20.7077955377778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000027">
+			<name>Poligono 37</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8378655236111,-20.7077916019445,0 -44.8380389544444,-20.7078692577778,0 -44.8379976883333,-20.7079508494444,0 -44.8378242572222,-20.7078731936111,0 -44.8378655236111,-20.7077916019445,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000028">
+			<name>Poligono 38</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8376920927778,-20.7077139461111,0 -44.8377333588889,-20.7076323547222,0 -44.8379067897222,-20.7077100105555,0 -44.8378655236111,-20.7077916019445,0 -44.8376920927778,-20.7077139461111,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000029">
+			<name>Poligono 39</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8379067897222,-20.7077100105555,0 -44.8380802205556,-20.7077876661111,0 -44.8380389544444,-20.7078692577778,0 -44.8378655236111,-20.7077916019445,0 -44.8379067897222,-20.7077100105555,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600002A">
+			<name>Poligono 40</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377333588889,-20.7076323547222,0 -44.8377746252778,-20.7075507630555,0 -44.8379480558333,-20.7076284188889,0 -44.8379067897222,-20.7077100105555,0 -44.8377333588889,-20.7076323547222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600002B">
+			<name>Poligono 41</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8379480558333,-20.7076284188889,0 -44.8381214866667,-20.7077060744445,0 -44.8380802205556,-20.7077876661111,0 -44.8379067897222,-20.7077100105555,0 -44.8379480558333,-20.7076284188889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600002C">
+			<name>Poligono 42</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377746252778,-20.7075507630555,0 -44.8378158913889,-20.7074691713889,0 -44.8379286213889,-20.7075196477778,0 -44.8379893219444,-20.7075468272222,0 -44.8379480558333,-20.7076284188889,0 -44.8377746252778,-20.7075507630555,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600002D">
+			<name>Poligono 43</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8379893219444,-20.7075468272222,0 -44.8380413511111,-20.7075701238889,0 -44.8381627527778,-20.7076244830555,0 -44.8381214866667,-20.7077060744445,0 -44.8379480558333,-20.7076284188889,0 -44.8379893219444,-20.7075468272222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600002E">
+			<name>Poligono 44</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8379960991666,-20.7073862302778,0 -44.8381073961111,-20.7074395397222,0 -44.8380413511111,-20.7075701238889,0 -44.8379893219444,-20.7075468272222,0 -44.8379286213889,-20.7075196477778,0 -44.8379960991666,-20.7073862302778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600002F">
+			<name>Poligono 45</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377932883333,-20.7071418408333,0 -44.8377451491666,-20.7070636541667,0 -44.8379154963889,-20.7069707994444,0 -44.8379636355555,-20.7070489861111,0 -44.8377932883333,-20.7071418408333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000030">
+			<name>Poligono 46</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8376970097222,-20.7069854672222,0 -44.8378673572222,-20.7068926127778,0 -44.8379154963889,-20.7069707994444,0 -44.8377451491666,-20.7070636541667,0 -44.8376970097222,-20.7069854672222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000031">
+			<name>Poligono 47</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8374361127778,-20.7073991891666,0 -44.8374663497222,-20.7073827075,0 -44.8375369022222,-20.70734425,0 -44.8377118330555,-20.7074225780556,0 -44.8376705669444,-20.7075041694444,0 -44.8374361127778,-20.7073991891666,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000032">
+			<name>Poligono 48</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377224561111,-20.7072431066667,0 -44.8377664580555,-20.7073145733333,0 -44.8377118330555,-20.7074225780556,0 -44.8375369022222,-20.70734425,0 -44.8377224561111,-20.7072431066667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000033">
+			<name>Poligono 49</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8376646891667,-20.7071492827778,0 -44.8377224561111,-20.7072431066667,0 -44.8375369022222,-20.70734425,0 -44.8374663497222,-20.7073827075,0 -44.8374064272222,-20.7073558761111,0 -44.8373846022222,-20.7073019547222,0 -44.8376646891667,-20.7071492827778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000034">
+			<name>Poligono 50</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8374329738889,-20.7071502758333,0 -44.8376069222222,-20.7070554586111,0 -44.8376646891667,-20.7071492827778,0 -44.8373846022222,-20.7073019547222,0 -44.8373638255556,-20.7072506238889,0 -44.8373795583334,-20.7071793919445,0 -44.8374329738889,-20.7071502758333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000035">
+			<name>Poligono 51</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8378649636111,-20.7073723452778,0 -44.8378666886111,-20.7073696416667,0 -44.83786861,-20.7073670577778,0 -44.8378707183334,-20.7073646063889,0 -44.8378730030556,-20.7073622991666,0 -44.8378754533334,-20.7073601477778,0 -44.8378780572222,-20.7073581622222,0 -44.8378808019444,-20.7073563525,0 -44.8378836741667,-20.7073547272222,0 -44.8378866597222,-20.7073532947222,0 -44.8378897444444,-20.7073520613889,0 -44.8378929130556,-20.7073510336111,0 -44.83789615,-20.7073502163889,0 -44.8378994397223,-20.7073496136111,0 -44.8379027661111,-20.7073492280556,0 -44.8379061130555,-20.7073490619445,0 -44.8379094638889,-20.7073491158333,0 -44.8379128027778,-20.7073493894444,0 -44.8379161133334,-20.7073498816666,0 -44.8379193791667,-20.70735059,0 -44.8379225847222,-20.7073515108333,0 -44.8379257138889,-20.7073526397222,0 -44.8379287519444,-20.7073539713889,0 -44.8379960991666,-20.7073862302778,0 -44.8379286213889,-20.7075196477778,0 -44.8378158913889,-20.7074691713889,0 -44.8378636108333,-20.7073748202778,0 -44.8378649636111,-20.7073723452778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000036">
+			<name>Poligono 52</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8381627527778,-20.7076244830555,0 -44.8380413511111,-20.7075701238889,0 -44.8381073961111,-20.7074395397222,0 -44.8381855988889,-20.7074769977778,0 -44.8381859527778,-20.7074771688889,0 -44.8381888711111,-20.7074787197222,0 -44.8381916672223,-20.7074804580556,0 -44.8381943280556,-20.7074823758334,0 -44.83819684,-20.7074844633334,0 -44.8381991908333,-20.7074867108334,0 -44.8382013697222,-20.7074891072222,0 -44.8382033652778,-20.7074916405556,0 -44.8382051683333,-20.7074942988889,0 -44.83820677,-20.7074970688889,0 -44.8382081622222,-20.7074999375,0 -44.8382093386111,-20.7075028902778,0 -44.8382102930556,-20.7075059133333,0 -44.8382110211111,-20.7075089913889,0 -44.8382115191667,-20.70751211,0 -44.8382117847222,-20.7075152533333,0 -44.8382118166666,-20.7075184069444,0 -44.8382116147222,-20.7075215544445,0 -44.83821118,-20.7075246813889,0 -44.8382105144444,-20.7075277722222,0 -44.8382096213889,-20.7075308116667,0 -44.8382085052778,-20.707533785,0 -44.8382071713889,-20.7075366780555,0 -44.8381627527778,-20.7076244830555,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000037">
+			<name>Poligono 53</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8373114322222,-20.7074434305555,0 -44.8376293005556,-20.7075857611111,0 -44.8375880341667,-20.7076673525,0 -44.8372913191667,-20.7075344938889,0 -44.8373114322222,-20.7074434305555,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000038">
+			<name>Poligono 54</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8372913191667,-20.7075344938889,0 -44.8375880341667,-20.7076673525,0 -44.8375467680556,-20.7077489441667,0 -44.8372712061111,-20.7076255569444,0 -44.8372913191667,-20.7075344938889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000039">
+			<name>Poligono 55</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8372712061111,-20.7076255569444,0 -44.8375467680556,-20.7077489441667,0 -44.8375055013889,-20.7078305355555,0 -44.8372510930556,-20.7077166202777,0 -44.8372712061111,-20.7076255569444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600003A">
+			<name>Poligono 56</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8372510930556,-20.7077166202777,0 -44.8375055013889,-20.7078305355555,0 -44.837464235,-20.7079121272222,0 -44.83723098,-20.7078076836111,0 -44.8372510930556,-20.7077166202777,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600003B">
+			<name>Poligono 57</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.83723098,-20.7078076836111,0 -44.837464235,-20.7079121272222,0 -44.8374229686111,-20.7079937186111,0 -44.8372108669445,-20.7078987469445,0 -44.83723098,-20.7078076836111,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600003C">
+			<name>Poligono 58</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8372108669445,-20.7078987469445,0 -44.8374229686111,-20.7079937186111,0 -44.8373817019444,-20.7080753102778,0 -44.8371907538889,-20.7079898102778,0 -44.8372108669445,-20.7078987469445,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600003D">
+			<name>Poligono 59</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8371907538889,-20.7079898102778,0 -44.8373817019444,-20.7080753102778,0 -44.8373394036111,-20.7081589413889,0 -44.8371701380556,-20.70808315,0 -44.8371907538889,-20.7079898102778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600003E">
+			<name>Poligono 60</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8371701380556,-20.70808315,0 -44.8373394036111,-20.7081589413889,0 -44.8372909155555,-20.7082548113889,0 -44.837146505,-20.7081901494444,0 -44.8371701380556,-20.70808315,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600003F">
+			<name>Poligono 61</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.837146505,-20.7081901494444,0 -44.8372909155555,-20.7082548113889,0 -44.8372310786111,-20.7083731188889,0 -44.8371173408333,-20.7083221911111,0 -44.837146505,-20.7081901494444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000040">
+			<name>Poligono 62</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.837331545,-20.7073523672222,0 -44.8374361127778,-20.7073991891666,0 -44.8376705669444,-20.7075041694444,0 -44.8376293005556,-20.7075857611111,0 -44.8373114322222,-20.7074434305555,0 -44.837331545,-20.7073523672222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000041">
+			<name>Poligono 63</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8365948505555,-20.7096645925,0 -44.8367819947222,-20.7097052577778,0 -44.8367603847222,-20.7097932997222,0 -44.8365732408333,-20.7097526344444,0 -44.8365948505555,-20.7096645925,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000042">
+			<name>Poligono 64</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8369272019444,-20.7092267794444,0 -44.8369916027778,-20.7091597491666,0 -44.8371340833333,-20.7092809391667,0 -44.8370696825,-20.7093479694445,0 -44.8369272019444,-20.7092267794444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000043">
+			<name>Poligono 65</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8369695588889,-20.7088814525,0 -44.8370562747222,-20.7089202808333,0 -44.8369737408333,-20.7090834636111,0 -44.8368870247222,-20.7090446352778,0 -44.8369695588889,-20.7088814525,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000044">
+			<name>Poligono 66</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8365732408333,-20.7097526344444,0 -44.8367603847222,-20.7097932997222,0 -44.836738775,-20.7098813416667,0 -44.8365516308334,-20.7098406763889,0 -44.8365732408333,-20.7097526344444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000045">
+			<name>Poligono 67</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8365516308334,-20.7098406763889,0 -44.836738775,-20.7098813416667,0 -44.8367171652778,-20.7099693836111,0 -44.8365300208333,-20.7099287180556,0 -44.8365516308334,-20.7098406763889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000046">
+			<name>Poligono 68</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8365300208333,-20.7099287180556,0 -44.8367171652778,-20.7099693836111,0 -44.8366955555556,-20.7100574255556,0 -44.8365084111111,-20.71001676,0 -44.8365300208333,-20.7099287180556,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000047">
+			<name>Poligono 69</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8365084111111,-20.71001676,0 -44.8366955555556,-20.7100574255556,0 -44.8366739455555,-20.7101454672222,0 -44.8364868011111,-20.7101048019445,0 -44.8365084111111,-20.71001676,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000048">
+			<name>Poligono 70</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8370560036111,-20.7090927191667,0 -44.8371204044444,-20.7090256888889,0 -44.837262885,-20.7091468788889,0 -44.8371984841667,-20.7092139088889,0 -44.8370560036111,-20.7090927191667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000049">
+			<name>Poligono 71</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8370562747222,-20.7089202808333,0 -44.837171925,-20.7089720647222,0 -44.8371204044444,-20.7090256888889,0 -44.8370560036111,-20.7090927191667,0 -44.8370374769445,-20.7091120022222,0 -44.8369737408333,-20.7090834636111,0 -44.8370562747222,-20.7089202808333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600004A">
+			<name>Poligono 72</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8369916027778,-20.7091597491666,0 -44.8370374769445,-20.7091120022222,0 -44.8370560036111,-20.7090927191667,0 -44.8371984841667,-20.7092139088889,0 -44.8371340833333,-20.7092809391667,0 -44.8369916027778,-20.7091597491666,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600004B">
+			<name>Poligono 73</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8366164605556,-20.7095765508333,0 -44.8368097197222,-20.7096185447222,0 -44.8368010677778,-20.7096275497222,0 -44.8367819947222,-20.7097052577778,0 -44.8365948505555,-20.7096645925,0 -44.8366164605556,-20.7095765508333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600004C">
+			<name>Poligono 74</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8364371191666,-20.710186745,0 -44.8364651902778,-20.7101928447222,0 -44.8366523355556,-20.7102335091667,0 -44.8366420375,-20.7102754658333,0 -44.8366419369444,-20.7102758663889,0 -44.83664104,-20.710278905,0 -44.8366399197222,-20.7102818769445,0 -44.8366385819444,-20.7102847683334,0 -44.8366370327778,-20.710287565,0 -44.8366352802778,-20.7102902530555,0 -44.8366333327778,-20.7102928194444,0 -44.8366311997222,-20.7102952519444,0 -44.8366288916667,-20.7102975383333,0 -44.8366264197222,-20.7102996677778,0 -44.8366237955555,-20.7103016297222,0 -44.8366210327778,-20.7103034147222,0 -44.8366181441667,-20.7103050138889,0 -44.8366151438889,-20.7103064197222,0 -44.8366120469444,-20.7103076252778,0 -44.8366088680555,-20.7103086244444,0 -44.8366056227778,-20.7103094127778,0 -44.8366023272222,-20.7103099858333,0 -44.8365989969445,-20.7103103413889,0 -44.8365956483333,-20.7103104777778,0 -44.8365922980555,-20.7103103936111,0 -44.8364093725,-20.7102997877778,0 -44.8364371191666,-20.710186745,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600004D">
+			<name>Poligono 75</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8381401627778,-20.7072322483333,0 -44.8383146458333,-20.7073077877778,0 -44.8382922030555,-20.7073536816667,0 -44.8382921077778,-20.7073538752778,0 -44.8382905872223,-20.7073566858334,0 -44.8382888622222,-20.7073593894444,0 -44.8382869408334,-20.7073619733333,0 -44.8382848325,-20.7073644247222,0 -44.8382825477778,-20.7073667316666,0 -44.8382800975,-20.7073688833333,0 -44.8382774936111,-20.7073708688889,0 -44.8382747488889,-20.7073726786111,0 -44.8382718766667,-20.7073743036111,0 -44.8382688911111,-20.7073757363889,0 -44.8382658063889,-20.7073769694445,0 -44.8382626380556,-20.7073779972222,0 -44.8382594008334,-20.7073788147222,0 -44.8382561111111,-20.7073794175,0 -44.8382527847222,-20.7073798030555,0 -44.8382494380556,-20.7073799691667,0 -44.8382460869444,-20.7073799152778,0 -44.8382427480556,-20.7073796416667,0 -44.8382394377778,-20.7073791494444,0 -44.8382361716667,-20.7073784411111,0 -44.8382329663889,-20.7073775202778,0 -44.8382298369445,-20.7073763913889,0 -44.8382267988889,-20.7073750597222,0 -44.8381000213889,-20.707314335,0 -44.8381401627778,-20.7072322483333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600004E">
+			<name>Poligono 76</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<coordinates>
+					-44.8382204458333,-20.7070680747222,0 -44.8383949286111,-20.7071436141667,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="5811540D1600004F">
+			<name>Poligono 77</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<coordinates>
+					-44.8382605872222,-20.7069859877778,0 -44.83843507,-20.7070615272222,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="5811540D16000050">
+			<name>Poligono 78</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<coordinates>
+					-44.8383007286111,-20.7069039011111,0 -44.8384752111111,-20.7069794402778,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="5811540D16000051">
+			<name>Poligono 79</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8382204458333,-20.7070680747222,0 -44.8383949286111,-20.7071436141667,0 -44.8383547872222,-20.7072257008333,0 -44.8381803044444,-20.7071501613889,0 -44.8382204458333,-20.7070680747222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000052">
+			<name>Poligono 80</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8382605872222,-20.7069859877778,0 -44.83843507,-20.7070615272222,0 -44.8383949286111,-20.7071436141667,0 -44.8382204458333,-20.7070680747222,0 -44.8382605872222,-20.7069859877778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000053">
+			<name>Poligono 81</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8383007286111,-20.7069039011111,0 -44.8384752111111,-20.7069794402778,0 -44.83843507,-20.7070615272222,0 -44.8382605872222,-20.7069859877778,0 -44.8383007286111,-20.7069039011111,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000054">
+			<name>Poligono 82</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.83834087,-20.7068218141667,0 -44.8385153525,-20.7068973536111,0 -44.8384752111111,-20.7069794402778,0 -44.8383007286111,-20.7069039011111,0 -44.83834087,-20.7068218141667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000055">
+			<name>Poligono 83</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8381803044444,-20.7071501613889,0 -44.8383547872222,-20.7072257008333,0 -44.8383146458333,-20.7073077877778,0 -44.8381401627778,-20.7072322483333,0 -44.8381803044444,-20.7071501613889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000056">
+			<name>Poligono 84</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8380929461111,-20.7071083180556,0 -44.8381803044444,-20.7071501613889,0 -44.8381401627778,-20.7072322483333,0 -44.8381000213889,-20.707314335,0 -44.8380058808333,-20.7072692430555,0 -44.8380929461111,-20.7071083180556,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000057">
+			<name>Poligono 85</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<coordinates>
+					-44.8380030847222,-20.7070652755555,0 -44.8379160191667,-20.7072262002778,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="5811540D16000058">
+			<name>Poligono 86</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377932883333,-20.7071418408333,0 -44.8379636355555,-20.7070489861111,0 -44.8380030847222,-20.7070652755555,0 -44.8379160191667,-20.7072262002778,0 -44.8378156191667,-20.70717811,0 -44.8377932883333,-20.7071418408333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000059">
+			<name>Poligono 87</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8380058808333,-20.7072692430555,0 -44.8379160191667,-20.7072262002778,0 -44.8380030847222,-20.7070652755555,0 -44.8380929461111,-20.7071083180556,0 -44.8380058808333,-20.7072692430555,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600005A">
+			<name>Poligono 88</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8383870325,-20.7067274144444,0 -44.8384331947222,-20.7066330144444,0 -44.8386076772222,-20.7067085536111,0 -44.838561515,-20.7068029536111,0 -44.8383870325,-20.7067274144444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600005B">
+			<name>Poligono 89</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8387108891667,-20.7069943283333,0 -44.8386150697222,-20.706952845,0 -44.8386751494444,-20.7068299847222,0 -44.8386758044445,-20.7068286991667,0 -44.8386774044445,-20.7068259283333,0 -44.8386792058333,-20.7068232691666,0 -44.8386812002778,-20.7068207347222,0 -44.8386833775,-20.7068183375,0 -44.8386857272222,-20.7068160888889,0 -44.8386882380556,-20.706814,0 -44.8386908975,-20.7068120808333,0 -44.8386936927778,-20.7068103411111,0 -44.8386966102778,-20.7068087888889,0 -44.8386996358333,-20.7068074322222,0 -44.8387027544444,-20.7068062772222,0 -44.8387059511111,-20.7068053297222,0 -44.8387092102778,-20.7068045944445,0 -44.8387125158334,-20.7068040747222,0 -44.8387158519445,-20.7068037733333,0 -44.8387192025,-20.7068036916667,0 -44.8387225505556,-20.70680383,0 -44.8387258805556,-20.7068041880555,0 -44.8387291758333,-20.7068047636111,0 -44.8387324202778,-20.7068055538889,0 -44.8387355983333,-20.7068065552778,0 -44.8387386944444,-20.7068077630555,0 -44.8387910391667,-20.7068304247222,0 -44.8387108891667,-20.7069943283333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600005C">
+			<name>Poligono 90</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8387910391667,-20.7068304247222,0 -44.8388428966667,-20.7068524777778,0 -44.8388415013889,-20.7068555013889,0 -44.8388391622222,-20.7068614119444,0 -44.8388372666667,-20.7068674616667,0 -44.8388358244445,-20.7068736208333,0 -44.8388348422222,-20.7068798597222,0 -44.838834325,-20.7068861477778,0 -44.8388342752778,-20.7068924547222,0 -44.8388346933333,-20.7068987494444,0 -44.8388355769445,-20.7069050013889,0 -44.8388369216667,-20.70691118,0 -44.8388387213889,-20.7069172555555,0 -44.8388409672222,-20.7069231980555,0 -44.8388436480556,-20.7069289786111,0 -44.8388467508333,-20.7069345691667,0 -44.8388502608333,-20.7069399425,0 -44.8388541602778,-20.7069450722222,0 -44.8388584305556,-20.7069499336111,0 -44.8388630511111,-20.7069545030556,0 -44.8388679988889,-20.7069587577778,0 -44.8388261938889,-20.7070442472222,0 -44.8388174697222,-20.7070404702778,0 -44.8387108891667,-20.7069943283333,0 -44.8387910391667,-20.7068304247222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600005D">
+			<name>Poligono 91</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8359080897222,-20.7098445241667,0 -44.8360465155555,-20.7096384377778,0 -44.8363225613889,-20.7093020994445,0 -44.8364343913889,-20.7094438561111,0 -44.8360136805556,-20.7102768472222,0 -44.8357239905555,-20.7101295855555,0 -44.8359080897222,-20.7098445241667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600005E">
+			<name>Poligono 92</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8370839280556,-20.7083372508333,0 -44.8372186986111,-20.7083975963889,0 -44.8371444186111,-20.7085444608334,0 -44.8370476419444,-20.7085011277778,0 -44.8370839280556,-20.7083372508333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600005F">
+			<name>Poligono 93</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8368814747223,-20.7088420113889,0 -44.8369695588889,-20.7088814525,0 -44.836887025,-20.7090446352778,0 -44.8367869525,-20.7089178205556,0 -44.8368814747223,-20.7088420113889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000060">
+			<name>Poligono 94</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.839035325,-20.7066095769445,0 -44.8391304877778,-20.7066516105556,0 -44.8390593005555,-20.7068261641667,0 -44.8389523761111,-20.7067802816667,0 -44.839035325,-20.7066095769445,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000061">
+			<name>Poligono 95</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8389483766667,-20.7065711713889,0 -44.839035325,-20.7066095769445,0 -44.8389523761111,-20.7067802816667,0 -44.8388650008334,-20.7067427877778,0 -44.8389483766667,-20.7065711713889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000062">
+			<name>Poligono 96</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.83878698,-20.7066058383333,0 -44.8388302975,-20.7065190152778,0 -44.8389483766667,-20.7065711713889,0 -44.8388650008334,-20.7067427877778,0 -44.8388082066666,-20.7067184166666,0 -44.83878698,-20.7066058383333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000063">
+			<name>Poligono 97</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.839035325,-20.7066095769445,0 -44.8389483766667,-20.7065711713889,0 -44.8388302975,-20.7065190152778,0 -44.8388770986111,-20.7064252094444,0 -44.8391779922222,-20.7065555861111,0 -44.8391304877778,-20.7066516105556,0 -44.839035325,-20.7066095769445,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000064">
+			<name>Poligono 98</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8388770986111,-20.7064252094444,0 -44.83892403,-20.7063311427778,0 -44.8392245977778,-20.7064613783333,0 -44.8391779922222,-20.7065555861111,0 -44.8388770986111,-20.7064252094444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000065">
+			<name>Poligono 99</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.83892403,-20.7063311427778,0 -44.8389983197222,-20.7062537777778,0 -44.8392753788889,-20.7063726672222,0 -44.8392245977778,-20.7064613783333,0 -44.83892403,-20.7063311427778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000066">
+			<name>Poligono 100</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8389983197222,-20.7062537777778,0 -44.8390824675,-20.7061905741666,0 -44.8393240569444,-20.7062942433333,0 -44.8392792502778,-20.7063659041667,0 -44.8392753788889,-20.7063726672222,0 -44.8389983197222,-20.7062537777778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000067">
+			<name>Poligono 101</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8390824675,-20.7061905741666,0 -44.839166615,-20.7061273705555,0 -44.8393730163889,-20.70621594,0 -44.8393240569444,-20.7062942433333,0 -44.8390824675,-20.7061905741666,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000068">
+			<name>Poligono 102</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.839166615,-20.7061273705555,0 -44.8392507625,-20.7060641669444,0 -44.8394234841667,-20.7061382838889,0 -44.83938641,-20.7061945191666,0 -44.8393730163889,-20.70621594,0 -44.839166615,-20.7061273705555,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000069">
+			<name>Poligono 103</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8392507625,-20.7060641669444,0 -44.8393517394444,-20.7059883222222,0 -44.8394806191667,-20.7060516197222,0 -44.8394234841667,-20.7061382838889,0 -44.8392507625,-20.7060641669444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600006A">
+			<name>Poligono 104</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8394518516666,-20.7059131272222,0 -44.8396463794444,-20.7059395625,0 -44.8394806191667,-20.7060516197222,0 -44.8393517394444,-20.7059883222222,0 -44.8394518516666,-20.7059131272222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600006B">
+			<name>Poligono 105</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8394938413889,-20.7058170102778,0 -44.8395990475,-20.7058244813889,0 -44.8397514055556,-20.7058217605555,0 -44.8398116372222,-20.7058578880556,0 -44.8397396933333,-20.7058999736111,0 -44.8396463794444,-20.7059395625,0 -44.8394518516666,-20.7059131272222,0 -44.8394938413889,-20.7058170102778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600006C">
+			<name>Poligono 106</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8384946458333,-20.7071991058333,0 -44.8385347872222,-20.7071170188889,0 -44.8387371875,-20.7072046441667,0 -44.8387624791667,-20.7072155936111,0 -44.8387368688889,-20.7072493116667,0 -44.8387097886111,-20.7072922477778,0 -44.8384946458333,-20.7071991058333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600006D">
+			<name>Poligono 107</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8384545047222,-20.7072811925,0 -44.8384946458333,-20.7071991058333,0 -44.8387097886111,-20.7072922477778,0 -44.8386691544444,-20.7073741211111,0 -44.8384545047222,-20.7072811925,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600006E">
+			<name>Poligono 108</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8384143633334,-20.7073632794444,0 -44.8384545047222,-20.7072811925,0 -44.8386691544444,-20.7073741211111,0 -44.8386283441666,-20.7074563491667,0 -44.8384143633334,-20.7073632794444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600006F">
+			<name>Poligono 109</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8384178552778,-20.7074645875,0 -44.8384161988889,-20.7074638402778,0 -44.8384132594444,-20.7074623255555,0 -44.8384104391667,-20.7074606213889,0 -44.8384077522222,-20.7074587363889,0 -44.8384052116667,-20.7074566797222,0 -44.8384028297222,-20.7074544613889,0 -44.8384006180556,-20.7074520919444,0 -44.8383985875,-20.7074495830555,0 -44.8383967477778,-20.7074469472222,0 -44.8383951080556,-20.7074441969445,0 -44.8383936761111,-20.7074413458333,0 -44.8383924591666,-20.7074384075,0 -44.8383914630556,-20.7074353963889,0 -44.8383906925,-20.7074323275,0 -44.8383901513889,-20.7074292152778,0 -44.8383898422222,-20.7074260752778,0 -44.8383897666666,-20.7074229225,0 -44.838389925,-20.7074197727778,0 -44.8383903163889,-20.7074166408334,0 -44.8383909391667,-20.7074135422222,0 -44.83839179,-20.7074104919444,0 -44.838392865,-20.707407505,0 -44.8383941588889,-20.7074045961111,0 -44.8384143633334,-20.7073632794444,0 -44.8386283441666,-20.7074563491667,0 -44.8385856227778,-20.7075365788889,0 -44.8385781988889,-20.7075484266667,0 -44.8384178552778,-20.7074645875,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000070">
+			<name>Poligono 110</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8381611155556,-20.7078800591666,0 -44.8382023816666,-20.7077984677778,0 -44.8383788044444,-20.7078774627778,0 -44.8383351313889,-20.7079579766666,0 -44.8381611155556,-20.7078800591666,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000071">
+			<name>Poligono 111</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8382023816666,-20.7077984677778,0 -44.8382436475,-20.7077168761111,0 -44.8384224772222,-20.7077969486111,0 -44.8383788044444,-20.7078774627778,0 -44.8382023816666,-20.7077984677778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000072">
+			<name>Poligono 112</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8383097383333,-20.7075862116667,0 -44.8383099930555,-20.7075857352778,0 -44.8383116216666,-20.7075829783333,0 -44.8383134508333,-20.7075803352777,0 -44.8383154713889,-20.7075778183333,0 -44.8383176736111,-20.7075754402778,0 -44.8383200466667,-20.7075732125,0 -44.8383225791667,-20.7075711461111,0 -44.8383252586111,-20.7075692505556,0 -44.8383280722222,-20.7075675358333,0 -44.8383310061111,-20.70756601,0 -44.8383340458334,-20.7075646802778,0 -44.8383371766667,-20.7075635533333,0 -44.8383403836111,-20.7075626347222,0 -44.8383436508333,-20.7075619286111,0 -44.8383469625,-20.7075614388889,0 -44.8383503022222,-20.7075611675,0 -44.8383536538889,-20.7075611161111,0 -44.8383570013889,-20.707561285,0 -44.8383603283333,-20.7075616730556,0 -44.8383636180556,-20.7075622783333,0 -44.838366855,-20.7075630983333,0 -44.8383700233333,-20.7075641286111,0 -44.8383731077778,-20.7075653644444,0 -44.8383760927778,-20.7075667997222,0 -44.8385196525,-20.7076418630555,0 -44.8384714419444,-20.7077188041667,0 -44.8384224772222,-20.7077969486111,0 -44.8382436475,-20.7077168761111,0 -44.8382849136111,-20.7076352844444,0 -44.8383097383333,-20.7075862116667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000073">
+			<name>Poligono 113</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.83762707,-20.70893597,0 -44.8376430019445,-20.7089044694444,0 -44.8377757861111,-20.7089681422222,0 -44.8377015758334,-20.7090891391667,0 -44.8376004872223,-20.7090438755555,0 -44.8375994491666,-20.7090433963889,0 -44.8375965130556,-20.7090418758333,0 -44.8375936969444,-20.7090401661111,0 -44.8375910141667,-20.7090382758333,0 -44.8375884780556,-20.7090362141667,0 -44.8375861011111,-20.7090339908333,0 -44.8375838947223,-20.7090316172222,0 -44.8375818697222,-20.7090291041667,0 -44.8375800361111,-20.7090264647222,0 -44.8375784025,-20.7090237111111,0 -44.8375769769444,-20.7090208572222,0 -44.8375757666667,-20.7090179163889,0 -44.8375747769445,-20.7090149036111,0 -44.8375740133334,-20.7090118330556,0 -44.8375734791666,-20.7090087197222,0 -44.8375731772222,-20.7090055791667,0 -44.8375731086111,-20.7090024263889,0 -44.8375732741667,-20.7089992766666,0 -44.8375736725,-20.7089961455555,0 -44.8375743022222,-20.7089930483333,0 -44.83757516,-20.7089899997222,0 -44.83762707,-20.70893597,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000074">
+			<name>Poligono 114</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8376966683334,-20.7087983613889,0 -44.8378382711111,-20.7088662627778,0 -44.8377757861111,-20.7089681422222,0 -44.8376430019445,-20.7089044694444,0 -44.8376966683334,-20.7087983613889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000075">
+			<name>Poligono 115</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377462066667,-20.7087004152778,0 -44.8379023977778,-20.7087753122222,0 -44.8378382711111,-20.7088662627778,0 -44.8376966683334,-20.7087983613889,0 -44.8377462066667,-20.7087004152778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000076">
+			<name>Poligono 116</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377897186111,-20.7086143838889,0 -44.8379680505556,-20.7086942336111,0 -44.8379023977778,-20.7087753122222,0 -44.8377462066667,-20.7087004152778,0 -44.8377897186111,-20.7086143838889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000077">
+			<name>Poligono 117</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8377897186111,-20.7086143838889,0 -44.8378309852778,-20.7085327922222,0 -44.8380287088889,-20.7086213247222,0 -44.8379680505556,-20.7086942336111,0 -44.8377897186111,-20.7086143838889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000078">
+			<name>Poligono 118</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8378309852778,-20.7085327922222,0 -44.8378722516667,-20.7084512005556,0 -44.8380893669444,-20.7085484161111,0 -44.8380287088889,-20.7086213247222,0 -44.8378309852778,-20.7085327922222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D16000079">
+			<name>Poligono 119</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8370406025,-20.7099943094444,0 -44.8368400205556,-20.7099507244444,0 -44.8368616302778,-20.7098626825,0 -44.837057585,-20.7099052619444,0 -44.8370406025,-20.7099943094444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600007A">
+			<name>Poligono 120</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.83688324,-20.7097746405556,0 -44.8370876130556,-20.7098190494444,0 -44.837057585,-20.7099052619444,0 -44.8368616302778,-20.7098626825,0 -44.83688324,-20.7097746405556,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1600007B">
+			<name>Poligono 121</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8369066213889,-20.7096793797222,0 -44.8371395697223,-20.7097375425,0 -44.8370876130556,-20.7098190494444,0 -44.83688324,-20.7097746405556,0 -44.8369066213889,-20.7096793797222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700007C">
+			<name>Poligono 122</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8370196744445,-20.7095617113889,0 -44.8371766166667,-20.7096952016666,0 -44.8371395697223,-20.7097375425,0 -44.8369066213889,-20.7096793797222,0 -44.8370196744445,-20.7095617113889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700007D">
+			<name>Poligono 123</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8370840755555,-20.7094946811111,0 -44.83723772,-20.7096253663889,0 -44.8371766166667,-20.7096952016666,0 -44.8370196744445,-20.7095617113889,0 -44.8370840755555,-20.7094946811111,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700007E">
+			<name>Poligono 124</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8371484763889,-20.7094276511111,0 -44.8373021211111,-20.7095583361111,0 -44.83723772,-20.7096253663889,0 -44.8370840755555,-20.7094946811111,0 -44.8371484763889,-20.7094276511111,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700007F">
+			<name>Poligono 125</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8371484763889,-20.7094276511111,0 -44.8372128775,-20.7093606208334,0 -44.8373687677778,-20.7094932163889,0 -44.8373021211111,-20.7095583361111,0 -44.8371484763889,-20.7094276511111,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000080">
+			<name>Poligono 126</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8372772783334,-20.7092935905556,0 -44.8374354147222,-20.7094280963889,0 -44.8373687677778,-20.7094932163889,0 -44.8372128775,-20.7093606208334,0 -44.8372772783334,-20.7092935905556,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000081">
+			<name>Poligono 127</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8373416788889,-20.7092265602778,0 -44.8374060797222,-20.70915953,0 -44.8375600130555,-20.7092904608333,0 -44.8374977138889,-20.7093592786111,0 -44.8373416788889,-20.7092265602778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000082">
+			<name>Poligono 128</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8367968008333,-20.7101268080555,0 -44.8368184108333,-20.7100387663889,0 -44.8370236197222,-20.7100833566666,0 -44.8370037586111,-20.7101717786111,0 -44.8367968008333,-20.7101268080555,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000083">
+			<name>Poligono 129</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8368400205556,-20.7099507244444,0 -44.8370406025,-20.7099943094444,0 -44.8370236197222,-20.7100833566666,0 -44.8368184108333,-20.7100387663889,0 -44.8368400205556,-20.7099507244444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000084">
+			<name>Poligono 130</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8362316794444,-20.7103981225,0 -44.8362188675,-20.7105937544445,0 -44.8361237002778,-20.7105641991667,0 -44.8360816930556,-20.7104921613889,0 -44.8360883958333,-20.7103898152778,0 -44.8362316794444,-20.7103981225,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000085">
+			<name>Poligono 131</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8363275330555,-20.7104036797222,0 -44.8363157319444,-20.7105838727778,0 -44.8362374247222,-20.7105995177778,0 -44.8362188675,-20.7105937544445,0 -44.8362316794444,-20.7103981227778,0 -44.8363275330555,-20.7104036797222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000086">
+			<name>Poligono 132</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8363275330555,-20.7104036797222,0 -44.8364272208334,-20.7104094597222,0 -44.8364154816666,-20.7105887088889,0 -44.8363515397222,-20.7105767188889,0 -44.8363157319444,-20.7105838727778,0 -44.8363275330555,-20.7104036797222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000087">
+			<name>Poligono 133</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8364272211111,-20.7104094597222,0 -44.8365230744444,-20.7104150169445,0 -44.8365101866667,-20.7106118094444,0 -44.8365010272222,-20.7106047502778,0 -44.8364154816666,-20.7105887088889,0 -44.8364272211111,-20.7104094597222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000088">
+			<name>Poligono 134</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8365230744444,-20.7104150169445,0 -44.8366189280556,-20.7104205741667,0 -44.836604345,-20.7106432513889,0 -44.8365512336111,-20.7106434441667,0 -44.8365101866667,-20.7106118094444,0 -44.8365230744444,-20.7104150169445,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000089">
+			<name>Poligono 135</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8366189280556,-20.7104205741667,0 -44.8367147816667,-20.7104261313889,0 -44.8367005855556,-20.7106429022222,0 -44.836604345,-20.7106432513889,0 -44.8366189280556,-20.7104205741667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700008A">
+			<name>Poligono 136</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8367147816667,-20.7104261313889,0 -44.8368103297222,-20.7104363536111,0 -44.8367968261111,-20.7106425527778,0 -44.8367005855556,-20.7106429022222,0 -44.8367147816667,-20.7104261313889,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700008B">
+			<name>Poligono 137</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8368103297222,-20.7104363536111,0 -44.8369215730556,-20.7104651786111,0 -44.8369188622222,-20.7104740941666,0 -44.8368876969445,-20.7105701880556,0 -44.8368719886111,-20.7106339083333,0 -44.8368660794444,-20.7106423011111,0 -44.8367968261111,-20.7106425527778,0 -44.8368103297222,-20.7104363536111,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700008C">
+			<name>Poligono 138</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8374060797222,-20.70915953,0 -44.8374376086111,-20.7091267136111,0 -44.8374383683334,-20.7091259411111,0 -44.8374407569444,-20.7091237288889,0 -44.8374433033333,-20.7091216786111,0 -44.8374459958333,-20.7091198005556,0 -44.8374488208334,-20.7091181038889,0 -44.837451765,-20.7091165966667,0 -44.8374548133333,-20.7091152863889,0 -44.8374579516667,-20.7091141794444,0 -44.8374611644444,-20.7091132811111,0 -44.8374644358334,-20.7091125958333,0 -44.8374677502778,-20.7091121269444,0 -44.8374710911111,-20.7091118766666,0 -44.8374744425,-20.7091118463889,0 -44.8374777880556,-20.7091120361111,0 -44.8374811113889,-20.709112445,0 -44.8374843961111,-20.7091130708333,0 -44.8374876266666,-20.7091139108333,0 -44.8374907869444,-20.7091149611111,0 -44.8374938616666,-20.7091162158333,0 -44.8376373569445,-20.7091804672222,0 -44.8375600130555,-20.7092904608333,0 -44.8374060797222,-20.70915953,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700008D">
+			<name>Poligono 139</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8372772783334,-20.7092935905556,0 -44.8373416788889,-20.7092265602778,0 -44.8374977138889,-20.7093592786111,0 -44.8374354147222,-20.7094280963889,0 -44.8372772783334,-20.7092935905556,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700008E">
+			<name>Poligono 140</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8380373169445,-20.7081248341667,0 -44.8380785830555,-20.7080432425,0 -44.8382630888889,-20.7081258566667,0 -44.8382350111111,-20.7082133533333,0 -44.8380373169445,-20.7081248341667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700008F">
+			<name>Poligono 141</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8379547844444,-20.7082880175,0 -44.8379960505555,-20.7082064258333,0 -44.8382069330555,-20.7083008502777,0 -44.83817856,-20.708388215,0 -44.8379547844444,-20.7082880175,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000090">
+			<name>Poligono 142</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8379960505555,-20.7082064258333,0 -44.8380373169445,-20.7081248341667,0 -44.8382350111111,-20.7082133533333,0 -44.8382069330555,-20.7083008502777,0 -44.8379960505555,-20.7082064258333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000091">
+			<name>Poligono 143</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8379135180555,-20.7083696091667,0 -44.8379547844444,-20.7082880175,0 -44.83817856,-20.708388215,0 -44.8381415136111,-20.7084716961111,0 -44.8379135180555,-20.7083696091667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000092">
+			<name>Poligono 144</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8378722516667,-20.7084512005556,0 -44.8379135180555,-20.7083696091667,0 -44.8381415136111,-20.7084716961111,0 -44.8380893669444,-20.7085484161111,0 -44.8378722516667,-20.7084512005556,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000093">
+			<name>Poligono 145</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8378182922222,-20.7068129227778,0 -44.8378673572222,-20.7068926127778,0 -44.8376970097222,-20.7069854672222,0 -44.8376482933333,-20.7069063427778,0 -44.8378182922222,-20.7068129227778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000094">
+			<name>Poligono 146</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8375487816666,-20.7069610277778,0 -44.8376069222222,-20.7070554586111,0 -44.8374329738889,-20.7071502758333,0 -44.8373746361111,-20.7070567263889,0 -44.8375487816666,-20.7069610277778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000095">
+			<name>Poligono 147</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8386150697222,-20.706952845,0 -44.8387108891667,-20.7069943283333,0 -44.8388174697222,-20.7070404702778,0 -44.8387773286111,-20.7071225572222,0 -44.8385749286111,-20.7070349319444,0 -44.8386150697222,-20.706952845,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000096">
+			<name>Poligono 148</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8385749286111,-20.7070349319444,0 -44.8387773286111,-20.7071225572222,0 -44.8387371875,-20.7072046441667,0 -44.8385347872222,-20.7071170188889,0 -44.8385749286111,-20.7070349319444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000097">
+			<name>Poligono 149</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8364343913889,-20.7094438561111,0 -44.8363225616667,-20.7093020991667,0 -44.8363509697222,-20.7092674866666,0 -44.8365522141667,-20.7091060844444,0 -44.8367869525,-20.7089178205556,0 -44.836887025,-20.7090446352778,0 -44.8369737408333,-20.7090834633333,0 -44.8370374775,-20.7091120022222,0 -44.8369916025,-20.7091597488889,0 -44.8369272019444,-20.7092267797222,0 -44.8368628013889,-20.7092938094445,0 -44.8370052813889,-20.7094149997222,0 -44.8368834311111,-20.7095418244444,0 -44.8366640777778,-20.7094941597222,0 -44.8366164605556,-20.7095765505555,0 -44.8365948502778,-20.7096645922222,0 -44.8365732402778,-20.7097526341667,0 -44.8365516313889,-20.7098406761111,0 -44.8365300211111,-20.7099287177778,0 -44.8365084111111,-20.7100167597222,0 -44.8364868008334,-20.7101048013889,0 -44.8364651908333,-20.7101928433333,0 -44.8364371191666,-20.7101867447222,0 -44.8364093725,-20.7102997877778,0 -44.8360136805556,-20.7102768472222,0 -44.8364343913889,-20.7094438561111,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000098">
+			<name>Poligono 150</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8368628011111,-20.7092938094445,0 -44.8369272019444,-20.7092267794444,0 -44.8370696825,-20.7093479694445,0 -44.8370052816667,-20.7094149994444,0 -44.8368628011111,-20.7092938094445,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D17000099">
+			<name>Poligono 151</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8366640777778,-20.7094941597222,0 -44.8368834311111,-20.7095418244444,0 -44.8368097197222,-20.7096185447222,0 -44.8366164605556,-20.7095765508333,0 -44.8366640777778,-20.7094941597222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700009A">
+			<name>Poligono 152</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8367968008333,-20.7101268080555,0 -44.8370037586111,-20.7101717786111,0 -44.8369838975,-20.7102602002778,0 -44.8367751911111,-20.71021485,0 -44.8367968008333,-20.7101268080555,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700009B">
+			<name>Poligono 153</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8368031908333,-20.7103225372222,0 -44.8367998805556,-20.7103220436111,0 -44.836796615,-20.7103213338889,0 -44.83679341,-20.7103204116667,0 -44.8367902811111,-20.7103192813889,0 -44.8367872436111,-20.7103179483334,0 -44.8367843125,-20.7103164191666,0 -44.8367815016667,-20.7103147013889,0 -44.8367788252778,-20.7103128033333,0 -44.8367762961111,-20.7103107344445,0 -44.8367739263889,-20.7103085044444,0 -44.8367717277778,-20.7103061241667,0 -44.8367697108334,-20.7103036055555,0 -44.8367678858334,-20.7103009605556,0 -44.8367662611111,-20.7102982025,0 -44.836764845,-20.7102953441666,0 -44.8367636441666,-20.7102924,0 -44.8367626644444,-20.7102893844444,0 -44.8367619108333,-20.7102863116667,0 -44.8367613869444,-20.7102831969445,0 -44.836761095,-20.7102800555556,0 -44.8367610369445,-20.7102769025,0 -44.8367612125,-20.7102737533334,0 -44.8367616213889,-20.7102706233333,0 -44.8367622611111,-20.7102675277778,0 -44.8367751911111,-20.7102148497222,0 -44.8369838972222,-20.7102602,0 -44.8369532725,-20.7103609244444,0 -44.8368060938889,-20.7103227888889,0 -44.8368031908333,-20.7103225372222,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700009C">
+			<name>Poligono 154</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8370417575,-20.7087470891667,0 -44.8370399147222,-20.7087498497222,0 -44.8370378719444,-20.7087524827778,0 -44.8370356388889,-20.7087549755555,0 -44.8370332263889,-20.7087573152777,0 -44.8370306463889,-20.7087594913889,0 -44.8370279113889,-20.7087614925,0 -44.8370250344444,-20.7087633094445,0 -44.83702203,-20.7087649330555,0 -44.8370189125,-20.7087663555555,0 -44.8370156972222,-20.7087675697222,0 -44.8370123994444,-20.7087685702778,0 -44.8370090358333,-20.7087693516667,0 -44.8370056222223,-20.7087699105556,0 -44.8370021758333,-20.7087702438889,0 -44.8369987127777,-20.7087703502778,0 -44.8369952505555,-20.7087702291667,0 -44.8369918055556,-20.7087698811111,0 -44.8369883947222,-20.7087693077778,0 -44.836985035,-20.7087685119444,0 -44.8369817422222,-20.7087674975,0 -44.8369785327778,-20.7087662694445,0 -44.8369754219444,-20.7087648336111,0 -44.8369724252777,-20.7087631975,0 -44.8369695572222,-20.7087613683333,0 -44.8369997244445,-20.7087175336111,0 -44.8370476416667,-20.7085011280555,0 -44.8371444188889,-20.7085444608334,0 -44.8370433144445,-20.7087443602778,0 -44.8370417575,-20.7087470891667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700009D">
+			<name>Poligono 155</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<coordinates>
+					-44.8391779922222,-20.7065555861111,0 -44.8388770986111,-20.7064252094444,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="5811540D1700009E">
+			<name>Poligono 156</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8381198494445,-20.7079616508333,0 -44.8381611155556,-20.7078800591666,0 -44.8383351313889,-20.7079579766666,0 -44.8382964816667,-20.70804074,0 -44.8381198494445,-20.7079616508333,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D1700009F">
+			<name>Poligono 157</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8380785830555,-20.7080432425,0 -44.8381198494445,-20.7079616508333,0 -44.8382964816667,-20.70804074,0 -44.8382961486111,-20.7080414533333,0 -44.8382630888889,-20.7081258566667,0 -44.8380785830555,-20.7080432425,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D170000A0">
+			<name>Poligono 158</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8359408302778,-20.7103812594445,0 -44.8360883958333,-20.7103898152778,0 -44.8360816930556,-20.7104921613889,0 -44.8359962402778,-20.7104267169444,0 -44.8359408302778,-20.7103812594445,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D170000A1">
+			<name>Poligono 159</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<LineString>
+				<tessellate>1</tessellate>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<coordinates>
+					-44.8387888872222,-20.7067194080556,0 -44.8387846416667,-20.7067281669445,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="5811540D170000A2">
+			<name>Poligono 160</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8387503969444,-20.7066436802778,0 -44.8387678711111,-20.7066079466667,0 -44.8387888872222,-20.7067194080556,0 -44.8387846461111,-20.7067281580555,0 -44.8387804105555,-20.7067262563889,0 -44.8387763263889,-20.7067240813889,0 -44.8387724133333,-20.7067216436111,0 -44.8387686905556,-20.7067189547222,0 -44.8387651763889,-20.7067160283333,0 -44.8387618875,-20.7067128783334,0 -44.8387588402778,-20.70670952,0 -44.8387560494445,-20.70670597,0 -44.8387535286111,-20.7067022452778,0 -44.83875129,-20.7066983644444,0 -44.8387493444445,-20.7066943458333,0 -44.8387477016666,-20.7066902094445,0 -44.8387463697222,-20.7066859755555,0 -44.8387453547222,-20.7066816641667,0 -44.8387446616666,-20.7066772969444,0 -44.8387442944444,-20.7066728947222,0 -44.8387442541667,-20.7066684791667,0 -44.8387445416667,-20.7066640716666,0 -44.838745155,-20.7066596938889,0 -44.8387460913889,-20.7066553669444,0 -44.8387473461111,-20.7066511119444,0 -44.8387489136111,-20.7066469497222,0 -44.8387503969444,-20.7066436802778,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D170000A3">
+			<name>Poligono 161</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8387822091667,-20.7063599805555,0 -44.838720635,-20.7064835166666,0 -44.8385526252777,-20.7064093777777,0 -44.8387084508334,-20.706323745,0 -44.8387822091667,-20.7063599805555,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D170000A4">
+			<name>Poligono 162</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.83834087,-20.7068218141667,0 -44.8383870325,-20.7067274144444,0 -44.838561515,-20.7068029536111,0 -44.8385153525,-20.7068973536111,0 -44.83834087,-20.7068218141667,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+		<Placemark id="5811540D170000A5">
+			<name>Poligono 163</name>
+			<description>Desenho exportado em 3/7/2024 as 10:13 via Metrica TOPO CAD </description>
+			<styleUrl>#__managed_style_0969641E063B33A4B399</styleUrl>
+			<Polygon>
+				<gx:altitudeMode>clampToSeaFloor</gx:altitudeMode>
+				<outerBoundaryIs>
+					<LinearRing>
+						<coordinates>
+							-44.8383870325,-20.7067274144444,0 -44.83834087,-20.7068218141667,0 -44.8383007286111,-20.7069039011111,0 -44.8382605872222,-20.7069859877778,0 -44.8382204458333,-20.7070680747222,0 -44.8381803044444,-20.7071501613889,0 -44.8380929461111,-20.7071083180556,0 -44.8380030847222,-20.7070652755555,0 -44.8379636355555,-20.7070489861111,0 -44.8379154963889,-20.7069707994444,0 -44.8378673572222,-20.7068926127778,0 -44.8378182922222,-20.7068129227778,0 -44.8385526252777,-20.7064093777777,0 -44.838720635,-20.7064835166666,0 -44.8386076744444,-20.7067085591666,0 -44.8384331947222,-20.7066330144444,0 -44.8383870325,-20.7067274144444,0 
+						</coordinates>
+					</LinearRing>
+				</outerBoundaryIs>
+			</Polygon>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Teste XML</name>
+
+    <Placemark>
+      <name>Lote 001</name>
+      <description>Lote de teste</description>
+      <ExtendedData>
+        <Data name="valor">
+          <value>100000.00</value>
+        </Data>
+        <Data name="parcelas">
+          <value>48</value>
+        </Data>
+      </ExtendedData>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -46.6333,-23.5505,0
+              -46.6323,-23.5505,0
+              -46.6323,-23.5495,0
+              -46.6333,-23.5495,0
+              -46.6333,-23.5505,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+  </Document>
+</kml>
+
+

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Teste de Área - Quadrado 100m x 100m</name>
+
+    <Placemark>
+      <name>Quadrado 100x100m</name>
+      <description>Quadrado de 100m x 100m para teste de área</description>
+      <ExtendedData>
+        <Data name="valor">
+          <value>200000.00</value>
+        </Data>
+        <Data name="parcelas">
+          <value>60</value>
+        </Data>
+      </ExtendedData>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>
+              -46.6333,-23.5505,0
+              -46.6323,-23.5505,0
+              -46.6323,-23.5495,0
+              -46.6333,-23.5495,0
+              -46.6333,-23.5505,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+
+  </Document>
+</kml>
+
+
